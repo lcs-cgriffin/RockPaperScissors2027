@@ -69,7 +69,7 @@ struct RockPaperScissorsView: View {
     // MARK: - Computed properties
     
     var body: some View {
-        VStack(spacing: 24) {
+        VStack(spacing: 30) {
             
             // The title at the top of the screen.
             Text("Banana Frog Pizza")
@@ -78,18 +78,15 @@ struct RockPaperScissorsView: View {
                 .foregroundStyle(Color.teal)
             // Shrink the title a little if it does not fit on one line.
                 .lineLimit(1)
-                .minimumScaleFactor(4)
+                .minimumScaleFactor(6)
             
             Text("Level: \(difficulty)")
                 .font(.headline)
                 .foregroundStyle(Color.secondary)
             
             
-            
-            
-            
             // Buttons for easy and hard mode.
-            HStack(spacing: 12) {
+            HStack(spacing: 30) {
                 Button {
                     chooseEasy()
                 } label: {
